@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Platform Redesign",
+    "client": "TechStart Solutions",
+    "status": "In Progress",
+    "progress": 75,
+    "team": [
+      {
+        "name": "Sarah Chen",
+        "avatar": "https://images.unsplash.com/photo-1560859389-c4fb2bd88016"
+      },
+      {
+        "name": "Marcus Johnson",
+        "avatar": "https://images.unsplash.com/photo-1585066047759-3438c34cf676"
+      },
+      {
+        "name": "Elena Rodriguez",
+        "avatar": "https://images.unsplash.com/photo-1700560970703-82fd3150d5ac"
+      }
+    ],
+    "technologies": ["React", "Node.js", "PostgreSQL"],
+    "dueDate": "Nov 15, 2024",
+    "statusColor": "bg-spring-green",
+    "image": "https://images.unsplash.com/photo-1635405074683-96d6921a2a68"
+  },
+  {
+    "id": 2,
+    "title": "Healthcare Dashboard",
+    "client": "MedTech Innovations",
+    "status": "Completed",
+    "progress": 100,
+    "team": [
+      {
+        "name": "David Kim",
+        "avatar": "https://images.unsplash.com/photo-1732286521833-fdf4b65b404a"
+      },
+      {
+        "name": "Lisa Thompson",
+        "avatar": "https://images.unsplash.com/photo-1648466982925-65dac4ed0814"
+      }
+    ],
+    "technologies": ["Vue.js", "Python", "MongoDB"],
+    "dueDate": "Delivered Oct 20, 2024",
+    "statusColor": "bg-success",
+    "image": "https://images.unsplash.com/photo-1723269489159-2258b7386e67"
+  },
+  {
+    "id": 3,
+    "title": "Mobile Banking App",
+    "client": "FinanceFlow Corp",
+    "status": "Planning",
+    "progress": 15,
+    "team": [
+      {
+        "name": "Alex Rivera",
+        "avatar": "https://images.unsplash.com/photo-1695830209166-161b6297541d"
+      },
+      {
+        "name": "Jordan Park",
+        "avatar": "https://images.unsplash.com/photo-1668049221564-862149a48e10"
+      }
+    ],
+    "technologies": ["React Native", "Express.js", "Redis"],
+    "dueDate": "Jan 30, 2025",
+    "statusColor": "bg-warning",
+    "image": "https://images.unsplash.com/photo-1676245437659-2a05627080e4"
+  },
+  {
+    "id": 4,
+    "title": "Mobile Banking App",
+    "client": "FinanceFlow Corp",
+    "status": "Planning",
+    "progress": 15,
+    "team": [
+      {
+        "name": "Alex Rivera",
+        "avatar": "https://images.unsplash.com/photo-1695830209166-161b6297541d"
+      },
+      {
+        "name": "Jordan Park",
+        "avatar": "https://images.unsplash.com/photo-1668049221564-862149a48e10"
+      }
+    ],
+    "technologies": ["React Native", "Express.js", "Redis"],
+    "dueDate": "Jan 30, 2025",
+    "statusColor": "bg-warning",
+    "image": "https://images.unsplash.com/photo-1676245437659-2a05627080e4"
+  }
+]

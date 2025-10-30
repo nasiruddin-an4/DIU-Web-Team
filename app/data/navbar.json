@@ -1,0 +1,13 @@
+{
+  "main": [
+    { "name": "Home", "path": "/homepage" },
+    { "name": "Projects", "path": "/projects-overview" },
+    { "name": "Team", "path": "/team-collective" },
+    { "name": "Process", "path": "/process-methodology" }
+  ],
+  "more": [
+    { "name": "Project Detail", "path": "/project-detail" },
+    { "name": "Team Profile", "path": "/team-member-profile" }
+  ],
+  "cta": [{ "label": "Explore Process" }, { "label": "Start Project" }]
+}
